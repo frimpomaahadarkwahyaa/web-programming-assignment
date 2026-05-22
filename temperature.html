@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+        <meta charset="UTF-8">
+        <title> Temperature Converter </title>
+        <link rel="Stylesheet" href="style.css">
+ </head>
+ <body>
+
+     <header>
+            <h1>Temperature Converter </h1>
+
+         <nav>
+                <a href="index.html">Home</a>
+                <a href="grade.html">Grade Converter</a>
+                <a href="staff.html">Staff Page</a>
+                <a href="temperature.html">Temperature Converter</a>
+         </nav>
+     </header>
+
+     <main>
+
+            <input type="number" id="temperatureInput" placeholder="Enter temperature">
+
+          <select id="unit">
+               <option value="celsius">Celsius</option>
+               <option value="fahrenheit">Fahrenheit</option>
+               <option value="kelvin">Kelvin</option>
+         </select>
+
+         <button onclick="convertTemperature()">
+                Convert
+         </button>
+
+            <h3 id="temperatureResult"></h3>
+            <img id="profileImage"
+            src="https://tse2.mm.bing.net/th/id/OIP.qXRyN23mK-Ka1OujsyFlwgHaJQ?cb=thfvnextfalcon&rs=1&pid=ImgDetMain&o=7&rm=3"
+            alt="Profile Image" 
+            width="300"
+            style="display:none;">
+     </main>
+         <footer>
+              <p>
+                    @ 2026 Adarkwaa |
+                    <span id="currentDate"></span>
+              </p>
+         </footer>
+
+        <script src="script.js"></script>
+ </body>
+</html>

@@ -1,0 +1,43 @@
+/* General page styling*/
+body {
+      font-family:Georgia, 'Times New Roman', Times, serif;
+      background-color: rgb(243, 244, 244);
+      margin: 0;
+      padding: 0;
+}
+
+/* Header styling*/
+header {
+    background-color: #ffffff;
+    color: rgb(1, 1, 1);
+    text-align: center;
+    padding: 20px;
+}
+
+/* Main content*/
+main {
+    padding: 20px;
+}
+/* Footer styling*/
+footer {
+    background-color: rgb(245, 253, 250);
+    color: rgb(43, 39, 34);
+    text-align: center;
+    padding: 10px;
+    position: 10px;
+    width: 100%;
+    bottom: 0;
+}
+/* Hidden image*/
+#profileImage {
+    width: 250px;
+    display: block;
+    margin-top: 20px;
+}
+/* Staff cards*/
+.staff-card {
+    background: rgb(193, 199, 203);
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
